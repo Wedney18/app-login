@@ -1,0 +1,27 @@
+{
+  "name": "app-login",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wedney18/app-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Wedney18/app-login/issues"
+  },
+  "homepage": "https://github.com/Wedney18/app-login#readme",
+  "description": "",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
