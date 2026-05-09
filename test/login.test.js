@@ -13,7 +13,7 @@ describe('Testes do Módulo de Login', () => {
 
         it('Deve retornar "Usuário não encontrado." quando o usuário com login e senha fornecida não for encontrado', function() {
             // Act
-            const resultado = realizarLogin('jose.alves', '654321');
+            const resultado = realizarLogin('junior.alcala', '654321');
 
             // Assert
             assert.equal(resultado, 'Usuário não encontrado.');
